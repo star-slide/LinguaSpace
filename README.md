@@ -1,7 +1,7 @@
 # 译界 LinguaSpace
 
 面向 Android 17 的单 APK 运行时本地化实验版。只将自己开发或获授权的可信应用导入容器。无需 Root、无障碍服务、截图权限或悬浮窗。
-
+注意：当前版本的汉化实现需要先过一边剧情，一键汉化功能未实现。
 [下载 v0.3.0-alpha 预览版](https://github.com/star-slide/LinguaSpace/releases/tag/v0.3.0-alpha) · [Android 构建和测试](https://github.com/star-slide/LinguaSpace/actions/workflows/android.yml)
 
 ## 已成功复现的应用
@@ -10,7 +10,7 @@
 
 | 应用 | 验证版本 | 实测结果 |
 |---|---|---|
-| Yurufuwa 1.0.2（`TwinkleSTARs.Yurufuwa`） | 译界 0.3 | 用已导入的专属词库生成 17 个 Unity 剧情脚本，1,497 条译文匹配 1,549 处。开场对白直接逐字显示中文，关闭汉化并重启后恢复日文。未通关，未验证存档兼容性 |
+| Yurufuwa 1.0.2（`TwinkleSTARs.Yurufuwa`） | 译界 0.3 | 用已导入的专属词库生成 17 个 Unity 剧情脚本，1,497 条译文匹配 1,549 处。开场对白直接逐字显示中文，关闭汉化并重启后恢复日文。未通关，未完全验证存档兼容性 |
 | Atlas（仓库内样例） | 译界 0.1 | 原生列表、按钮、动态计数和页面跳转。密码页保持原文 |
 | Harbor（仓库内样例） | 译界 0.1 | 原生弹窗标题、正文和按钮翻译，以及多应用切换 |
 
