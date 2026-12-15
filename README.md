@@ -45,6 +45,10 @@ verify 脚本使用本机调试证书签名预览包，并给三个自建样例�
 - [测试记录与复现步骤](docs/verification.md)
 - [容器来源及修改](runtime/NOTICE.md) 和 [许可证](runtime/LICENSE-NestSpace)
 
-## 第三方代码与许可
+## 开源许可
 
-容器及插件接口部分来自 NestSpace，版权归 2026 年 chuccp 及相应贡献者所有。详见 [来源与修改说明](runtime/NOTICE.md) 和 [Apache License 2.0 全文](runtime/LICENSE-NestSpace)。Gradle Wrapper 保留上游许可。第三方许可仅适用于相应代码，项目自研部分尚未指定开源许可证。仓库不包含游戏安装包、剧情资源或翻译表。
+译界 LinguaSpace 的自研代码采用 [Apache License 2.0](LICENSE)（SPDX 标识符为 `Apache-2.0`）。版权与署名见 [NOTICE](NOTICE)。
+
+容器及插件接口部分改编自 [NestSpace](https://github.com/chuccp/NestSpace)，保留上游的 [许可证](runtime/LICENSE-NestSpace) 和 [来源与修改说明](runtime/NOTICE.md)。Gradle Wrapper 及其他第三方组件沿用各自的许可。
+
+仓库不包含游戏安装包、剧情资源或翻译表。项目许可证不涵盖用户导入的应用及其资源。

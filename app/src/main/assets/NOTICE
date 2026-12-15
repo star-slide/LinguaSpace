@@ -1,0 +1,9 @@
+LinguaSpace
+Copyright 2026 LinguaSpace contributors
+
+This project includes code adapted from NestSpace (Copyright 2026 chuccp),
+licensed under the Apache License, Version 2.0.
+https://github.com/chuccp/NestSpace/tree/1738a675f0c834c1b2db9a5eba07b522b698dbdf
+
+See runtime/NOTICE.md for the changes made to the container and plugin API.
+The Gradle Wrapper retains its original authors' notices and license.
