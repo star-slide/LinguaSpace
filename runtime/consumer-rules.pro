@@ -1,0 +1,3 @@
+-keep class com.coke.nestspace.container.** { *; }
+-keep class com.coke.nestspace.runtime.plugin.** { *; }
+-keep class android.content.** { *; }

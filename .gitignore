@@ -1,0 +1,11 @@
+.work/
+.gradle/
+.idea/
+.kotlin/
+**/build/
+**/.cxx/
+local.properties
+*.jks
+*.keystore
+*.log
+dist/

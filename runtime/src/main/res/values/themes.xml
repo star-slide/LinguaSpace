@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Virtual" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Container hosts draw their own placeholder and headless launches stay
+         invisible, so suppress the system starting window. -->
+    <style name="Theme.Virtual.Container" parent="Theme.Virtual">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <!-- Mirror hosts only hold the target Activity token; their window must
+         never darken the assistant screen during target Activity switches. -->
+    <style name="Theme.Virtual.Container.Mirror" parent="Theme.Virtual.Container">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <!-- Android 12+ always creates a system splash window for a new
+             Activity, even with windowDisablePreview. Keep it transparent so
+             a mirror child host cannot flash a full-screen splash. -->
+        <item name="android:windowSplashScreenBackground">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@null</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+    </style>
+
+    <style name="Theme.Virtual.Assistant" parent="android:Theme.Material.NoActionBar">
+        <!-- The voice sheet floats over the desktop/app; let the window and
+             Compose gradient blend with what is behind them. -->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+# Modified by LinguaSpace from NestSpace (Copyright 2026 chuccp, Apache-2.0).
+cmake_minimum_required(VERSION 3.22.1)
+project(lingua)
+add_library(lingua SHARED check.cpp)
+add_library(lingua_player SHARED unity_text.cpp)
+foreach(lib lingua lingua_player)
+    target_compile_features(${lib} PRIVATE cxx_std_17)
+    target_compile_options(${lib} PRIVATE -Wall -Wextra -Werror -fvisibility=hidden)
+    target_link_options(${lib} PRIVATE "-Wl,-z,max-page-size=16384")
+endforeach()
+target_link_libraries(lingua_player PRIVATE dl)
