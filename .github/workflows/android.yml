@@ -11,9 +11,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
       - uses: gradle/actions/setup-gradle@v4
-      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "cmake;3.22.1" "ndk;30.0.16248370"
+      - name: Install Android SDK components
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          "$SDKMANAGER" --version
+          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" "platforms;android-37.0" "build-tools;37.0.0" "cmake;3.22.1" "ndk;30.0.16248370"
       - run: bash gradlew :adapters:testDebugUnitTest :translation:testDebugUnitTest :runtime:testDebugUnitTest :samples:assembleDebug :app:assembleDebug :app:assembleRelease :app:lintRelease
       - run: |
           APK=app/build/outputs/apk/release/app-release-unsigned.apk
